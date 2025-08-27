@@ -1,0 +1,292 @@
+/* Navbar */
+.navbar-brand img {
+  height: 50px;
+}
+
+.btn-purple {
+  background: linear-gradient(to right, rgb(156, 39, 176), rgb(103, 58, 183));
+  color: white;
+  border: none;
+  font-weight: 500;
+  padding: 8px 16px;
+  border-radius: 6px;
+}
+
+.btn-purple:hover {
+  opacity: 0.9;
+  color: white;
+}
+
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(
+    90deg,
+    rgb(249, 248, 255) 0%,
+    rgb(255, 246, 251) 100%
+  );
+  min-height: 800px;
+  display: flex;
+  align-items: center;
+  padding: 0;
+  margin: 0;
+}
+
+/* Row inside hero (no box, no shadow) */
+.hero .row {
+  box-shadow: none;
+  border-radius: 0;
+  margin: 0;
+}
+
+/* Container inside hero */
+.hero .container {
+  max-width: 100%;
+  padding: 0 5%;
+}
+
+/* Hero heading styles */
+.hero h1 {
+  font-weight: 700;
+  font-size: 40px;
+  line-height: 1.3;
+  margin-top: 20px;
+}
+
+.hero .highlight {
+  color: rgb(142, 36, 170);
+}
+
+/* Badge style */
+.hero .leader-badge {
+  display: inline-block;
+  background: rgb(243, 229, 245);
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 14px;
+}
+
+/* Paragraph in hero */
+.hero p {
+  font-size: 16px;
+  color: rgb(85, 85, 85);
+  margin-top: 15px;
+}
+
+/* Hero image */
+.hero-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  transform: none;
+}
+
+.long {
+  text-align: center;
+  background-color: rgb(255, 255, 255);
+}
+
+.long img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+
+
+/* Explore Button */
+.explore-btn {
+  background: linear-gradient(to right, rgb(160, 32, 240), rgb(128, 0, 255));
+  border: none;
+  font-weight: 600;
+  padding: 10px 20px;
+  border-radius: 6px;
+  color: white;
+  box-shadow: 0px 5px 15px rgba(128, 0, 255, 0.4);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.explore-btn:hover {
+  transform: scale(1.07);
+  box-shadow: 0px 8px 20px rgba(128, 0, 255, 0.6);
+  cursor: pointer;
+}
+
+
+/* Contact Info */
+.contact-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: Arial, sans-serif;
+  margin-top: 20px;
+}
+
+.contact-text {
+  font-size: 14px;
+  color: rgb(85, 85, 85);
+}
+
+.contact-number {
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  color: rgb(26, 26, 26);
+  transition: color 0.3s ease;
+}
+
+.contact-number:hover {
+  color: blue;
+}
+
+.contact-info i {
+  font-size: 14px;
+  color: rgb(160, 32, 240);
+}
+
+/* General Layout */
+.col {
+  margin-top: 50px;
+  margin-left: 50px;
+  margin-right: 100px;
+  display: flex;
+  justify-content: space-around;
+}
+
+.row {
+  box-shadow: 5px 5px 15px rgb(83, 82, 82);
+  border-radius: 10px;
+}
+
+.row:hover {
+  transform: scale(1.01);
+}
+
+.bancol {
+  display: flex;
+}
+
+.banrow span {
+  color: rgb(179, 0, 192);
+}
+
+.picscol {
+  margin: 40px;
+}
+
+.picscol img {
+  width: 200px;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.picscol img:hover {
+  transform: scale(1.05);
+}
+
+.insta-btn {
+  display: inline-block; 
+  border-radius: 50%;
+  font-size: 60px;
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.insta-btn:hover { 
+  transform: scale(1.1);
+  color: rgb(216, 81, 14);
+}
+
+
+
+#sp2 {
+  color: rgb(179, 0, 192);
+}
+
+.cont1 {
+  display: flex;
+  margin: 30px;
+}
+
+.navbtn1 {
+  margin-left: 600px;
+  padding: 12px;
+  border-radius: 10px;
+  background-color: rgb(179, 0, 192);
+  color: white;
+  font-weight: bolder;
+}
+
+.navbtn1:hover {
+  transform: scale(1.1);
+}
+
+.clsincol {
+  margin-top: 0px;
+  margin-left: 20px;
+  display: flex;
+}
+
+.clsinrow img {
+  width: 350px;
+  margin: 10px;
+}
+
+#insh4 {
+  color: rgb(65, 65, 65);
+}
+
+.bcmins {
+  margin: 50px;
+  margin-left: 100px;
+  display: flex;
+  width: 1300px;
+  background-color: rgb(179, 0, 192);
+  padding: 40px;
+  border-radius: 10px;
+  box-shadow: 5px 5px 15px rgb(102, 102, 102);
+}
+
+.btnins {
+  border-radius: 10px;
+  padding: 10px;
+  background-color: white;
+  color: rgb(179, 0, 192);
+}
+
+.fotmain {
+  width: 100%;
+  height: 400px;
+  display: flex;
+  background-color: rgb(30, 30, 61);
+}
+
+.fotsub1 img {
+  width: 150px;
+}
+
+.fotsub1 {
+  width: 400px;
+  padding-top: 50px;
+}
+
+.fotsub2 h2 {
+  margin-left: 20px;
+  margin-bottom: 30px;
+  color: white;
+}
+
+.fotsub2 ul li a {
+  text-decoration: none;
+  color: rgb(255, 255, 255);
+}
+
+.fotsub2 ul {
+  list-style: none;
+}
+
+.foot2 {
+  background-color: rgb(30, 30, 61);
+  color: white;
+}
